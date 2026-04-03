@@ -502,6 +502,15 @@ main {
   margin-top: 28px;
 }
 
+.contact-form input[name='website'] {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 .contact-form {
   display: flex;
   flex-direction: column;
